@@ -1,0 +1,58 @@
+# macOS noise
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# Python / Poetry artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+venv/
+env/
+.env
+.env.*
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+
+# Local databases
+*.db
+*.sqlite3
+*.sqlite
+
+# Node / Next.js artifacts
+node_modules/
+.next/
+out/
+.turbo/
+.pnpm-store/
+pnpm-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+
+# Generated assets
+coverage/
+tmp/
+
+# Assessment brief
+Job Assessment_Nanofacile.md
+
+

@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "company-api"
+version = "0.1.0"
+description = "FastAPI vertical slice for the AI-SaaS-Prototype project"
+authors = ["Candidate <candidate@example.com>"]
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.110.0"
+uvicorn = { extras = ["standard"], version = "^0.30.0" }
+sqlmodel = "^0.0.16"
+sqlalchemy = "^2.0.30"
+pydantic = "^2.7.1"
+langchain = "^1.0.0"
+langchain-openai = "^1.0.0"
+httpx = "^0.27.0"
+langchain-groq = "^1.1.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.2.0"
+pytest-asyncio = "^0.23.6"
+ruff = "^0.4.4"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
